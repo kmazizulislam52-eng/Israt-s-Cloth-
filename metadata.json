@@ -1,0 +1,6 @@
+{
+  "name": "Israt's Cloth",
+  "description": "A comprehensive, highly polished full-stack e-commerce marketplace supporting English and Bengali. Features interactive product showcase, shopping cart, checkout, order tracking, admin dashboard with analytics, reviews, and a real-time Gemini-powered customer support chatbot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
